@@ -1,0 +1,12 @@
+.DS_Store
+.idea
+.vscode
+.trae
+
+app/node_modules
+app/dist
+app/dist-ssr
+app/*.local
+
+*— копия.webp
+*** End Patch}Oops tool expects FREEFORM patch not JSON. Let's correct. We'll call apply_patch with patch string. We'll do in commentary channel. Let's proceed.
